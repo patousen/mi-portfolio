@@ -1,13 +1,346 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>mi-portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio técnico de Patricio Anrrique (patousen), desde Zona Sur, Buenos Aires, Argentina: estudiante de Licenciatura en Sistemas (UNLa) y desarrollador Full-Stack Jr. con base en Backend (Java 17, Spring Boot y MySQL)."
+    />
+    <title>Patricio Anrrique — Portfolio</title>
   </head>
   <body>
-    <div id="app"></div>
+    <a class="skip-link" href="#contenido-principal">Ir al contenido principal</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#inicio">patousen</a>
+        <nav class="site-nav" aria-label="Navegación principal">
+          <ul>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#tecnologias">Tecnologías</a></li>
+            <li><a href="#formacion">Formación</a></li>
+            <li><a href="#experiencia">Experiencia</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido-principal" class="container site-main">
+      <section id="inicio" class="section hero-section" aria-labelledby="hero-title">
+        <div class="hero-grid">
+          <div class="hero-intro">
+            <h1 id="hero-title">Patricio Anrrique</h1>
+            <p class="hero-role">Full-Stack Jr. con base en Backend</p>
+            <p class="hero-summary">
+              ¡Buenas! Soy Patricio. Estudio Sistemas en la UNLa y me estoy
+              formando en desarrollo Full-Stack en Fundación Pescar. Trabajo principalmente con
+              <span class="kw">Java, Spring Boot y MySQL</span> del lado servidor, e interfaces en
+              HTML, CSS, JavaScript y Thymeleaf.
+            </p>
+            <p class="hero-summary">Acá voy juntando los proyectos que voy terminando.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+              <a
+                class="btn btn-secondary"
+                href="https://github.com/patousen"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+
+          <aside class="dt-card hero-card" aria-labelledby="ficha-rapida-title">
+            <p id="ficha-rapida-title" class="card-meta">Ficha rápida</p>
+            <dl class="quick-sheet">
+              <div class="quick-sheet-row">
+                <dt>Ubicación</dt>
+                <dd>Zona Sur, Buenos Aires, Argentina</dd>
+              </div>
+              <div class="quick-sheet-row">
+                <dt>Stack</dt>
+                <dd>Java 17, Spring Boot, MySQL, Thymeleaf, HTML/CSS/JS</dd>
+              </div>
+              <div class="quick-sheet-row">
+                <dt>Formación</dt>
+                <dd>Sistemas (UNLa) · Fundación Pescar</dd>
+              </div>
+              <div class="quick-sheet-row">
+                <dt>Idiomas</dt>
+                <dd>Español nativo · Inglés B2</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <section id="proyectos" class="section" aria-labelledby="proyectos-title">
+        <header class="section-header">
+          <h2 id="proyectos-title">Proyectos</h2>
+        </header>
+
+        <div class="projects-feed">
+          <article class="dt-card dt-card--featured project-card">
+            <p class="card-meta">01 · Finalizado · 2026</p>
+            <h3>Epicentro Gourmet</h3>
+            <p class="card-desc">
+              Sistema web grupal de Objetos 2 (UNLa). Del lado servidor trabajé lógica de
+              liquidación de haberes, generación de recibos en PDF con iText, envíos de correo con
+              JavaMailSender y endpoints REST documentados con Swagger. En la interfaz ajusté vistas
+              Thymeleaf y estilos CSS (encabezado unificado, modo oscuro y contraste).
+            </p>
+            <ul class="tag-list" aria-label="Tecnologías de Epicentro Gourmet">
+              <li>Java 17</li>
+              <li>Spring Boot</li>
+              <li>Hibernate</li>
+              <li>MySQL</li>
+              <li>Thymeleaf</li>
+              <li>Swagger</li>
+              <li>iText</li>
+              <li>JavaMailSender</li>
+            </ul>
+            <div class="project-actions">
+              <a
+                class="link-btn"
+                href="https://github.com/sOliveto93/TPGrupalHito2Grupo06"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver repositorio en GitHub ↗
+              </a>
+              <p class="project-note">
+                Repositorio grupal (sOliveto93/TPGrupalHito2Grupo06) · Mis aportes figuran bajo el
+                usuario patousen.
+              </p>
+            </div>
+          </article>
+
+          <article class="dt-card project-card">
+            <p class="card-meta">02 · En curso · 2026</p>
+            <h3>Portfolio personal</h3>
+            <p class="card-desc">
+              Mi portfolio personal, armado con HTML, CSS, JavaScript y Vite para reunir mis
+              proyectos y vías de contacto.
+            </p>
+            <ul class="tag-list" aria-label="Tecnologías de Portfolio personal">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Vite</li>
+            </ul>
+            <div class="project-actions">
+              <a
+                class="link-btn"
+                href="https://github.com/patousen"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Perfil en GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="dt-card project-card">
+            <p class="card-meta">03 · Próximamente · 2027</p>
+            <h3>Próximo proyecto — Fundación Pescar</h3>
+            <p class="card-desc">
+              Próximo proyecto práctico de Fundación Pescar. Lo voy a subir cuando esté terminado.
+            </p>
+            <ul class="tag-list" aria-label="Áreas del próximo proyecto">
+              <li>Web Full-Stack</li>
+              <li>Datos</li>
+              <li>Agentes de IA</li>
+            </ul>
+            <p class="project-note">Sin enlace todavía — se publicará al finalizar.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="tecnologias" class="section" aria-labelledby="tecnologias-title">
+        <header class="section-header">
+          <h2 id="tecnologias-title">Tecnologías</h2>
+        </header>
+
+        <div class="tech-grid">
+          <article class="dt-card dt-card--featured tech-card">
+            <p class="card-meta">Core — Backend y datos</p>
+            <h3>Java, Spring Boot y MySQL</h3>
+            <p class="card-desc">
+              Arquitectura en capas (Controller, Service, Repository, DTOs), modelado y consultas
+              relacionales en MySQL, validaciones HTTP (ResponseEntity, código 400),
+              SecurityConfiguration, PDFs con iText y correos con JavaMailSender en Epicentro
+              Gourmet. Documentación de endpoints con Swagger UI y pruebas con Postman.
+            </p>
+            <ul class="tag-list">
+              <li>Java 17</li>
+              <li>Spring Boot</li>
+              <li>MySQL</li>
+              <li>Hibernate</li>
+              <li>Maven</li>
+              <li>REST / Swagger</li>
+            </ul>
+          </article>
+
+          <article class="dt-card tech-card">
+            <p class="card-meta">Frontend e interfaz web</p>
+            <h3>Thymeleaf, HTML5, CSS3 y JavaScript</h3>
+            <p class="card-desc">
+              Vistas integradas con Spring Boot usando Thymeleaf en Epicentro Gourmet (unificación
+              del encabezado, estilos globales, modo oscuro, contraste, íconos y espaciado en
+              tablas). Maquetado responsive en HTML5/CSS3 con variables CSS y JavaScript en Vite
+              (este portfolio).
+            </p>
+            <ul class="tag-list">
+              <li>Thymeleaf</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Vite</li>
+              <li>Node.js</li>
+            </ul>
+          </article>
+
+          <article class="dt-card tech-card">
+            <p class="card-meta">Ingeniería de Software y colaboración</p>
+            <h3>Requisitos, procesos y Git en equipo</h3>
+            <p class="card-desc">
+              Análisis de requisitos, organización de proyectos por etapas y trabajo bajo enfoques
+              ágiles. Colaboración en Git con ramas (main, api-rest y ramas por funcionalidad), pull
+              requests, resolución de conflictos y documentación en Markdown.
+            </p>
+            <ul class="tag-list">
+              <li>Requisitos</li>
+              <li>Armado de proyectos</li>
+              <li>Metodologías ágiles</li>
+              <li>Git en equipo</li>
+            </ul>
+          </article>
+
+          <article class="dt-card tech-card">
+            <p class="card-meta">Herramientas, datos y soporte</p>
+            <h3>Entorno, datos y administración</h3>
+            <p class="card-desc">
+              Consultas y carga de datos de prueba en MySQL Workbench; manejo práctico de Excel y
+              Power BI para organizar información. Entorno diario en Windows y conocimientos
+              operativos de Active Directory y Microsoft 365.
+            </p>
+            <ul class="tag-list">
+              <li>MySQL Workbench</li>
+              <li>Excel</li>
+              <li>Power BI</li>
+              <li>VS Code</li>
+              <li>PowerShell</li>
+              <li>Git Bash</li>
+              <li>Active Directory</li>
+              <li>Microsoft 365</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="formacion" class="section" aria-labelledby="formacion-title">
+        <header class="section-header">
+          <h2 id="formacion-title">Formación</h2>
+        </header>
+
+        <div class="dt-card info-card">
+          <ul class="retro-list education-list">
+            <li>
+              <strong>Universidad Nacional de Lanús (UNLa)</strong> — Licenciatura en Sistemas (3.º
+              año en curso). Enfoque valorado: desarrollo backend (Java, Spring Boot, MySQL) e
+              Ingeniería de Software (requisitos, armado de proyectos y trabajo ágil).
+            </li>
+            <li>
+              <strong>Fundación Pescar</strong> (noviembre 2026 – actualidad) — Beca en Programación
+              Web Full-Stack, Datos y Agentes de IA.
+            </li>
+            <li><strong>Idiomas:</strong> Español nativo · Inglés B2.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="experiencia" class="section" aria-labelledby="experiencia-title">
+        <header class="section-header">
+          <h2 id="experiencia-title">Experiencia</h2>
+        </header>
+
+        <article class="dt-card info-card">
+          <header class="entry-header">
+            <h3>Vidriería y casa de aberturas de Burzaco</h3>
+            <p class="entry-period">junio 2022 – agosto 2026</p>
+          </header>
+          <ul class="retro-list">
+            <li>Atención al público, mediciones y elaboración de presupuestos.</li>
+            <li>
+              Instalaciones a domicilio, corte, perforado, pulido y armado de aberturas de aluminio
+              (líneas Herrero y Módena) y espejos.
+            </li>
+            <li>Capacitación práctica de nuevos ingresantes.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="contacto" class="section" aria-labelledby="contacto-title">
+        <header class="section-header">
+          <h2 id="contacto-title">Contacto</h2>
+        </header>
+
+        <div class="dt-card dt-card--featured contact-card">
+          <p class="contact-lead">
+            Abierto a oportunidades Full-Stack Jr. (foco Backend), Backend Jr., QA Trainee o Soporte
+            Técnico N1.
+          </p>
+          <div class="contact-actions">
+            <a class="link-btn" href="mailto:patricioanrrique17@gmail.com">
+              patricioanrrique17@gmail.com ↗
+            </a>
+            <a
+              class="link-btn"
+              href="https://github.com/patousen"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub (patousen) ↗
+            </a>
+            <a
+              class="link-btn"
+              href="https://www.linkedin.com/in/patricioanrrique/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-credit">
+          Desarrollado por <strong class="footer-author">Patricio Anrrique</strong> ·
+          <a class="footer-handle" href="#">patousen</a>
+        </p>
+        <p class="footer-links">
+          <a href="https://github.com/patousen" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a
+            href="https://www.linkedin.com/in/patricioanrrique/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="mailto:patricioanrrique17@gmail.com">Email</a>
+        </p>
+        <p class="footer-copy">© <span id="current-year">2026</span> Patricio Anrrique</p>
+      </div>
+    </footer>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
